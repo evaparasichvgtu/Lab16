@@ -157,8 +157,7 @@ double* calc_elements(double* a, int n, double* c, int l)
         d[k] = c[i];
         k++;
     }
-
-```
-
     return d;
 }
+
+```
